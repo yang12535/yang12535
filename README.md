@@ -1,18 +1,15 @@
 # 👋 你好，我是 yang12535
 
-> 安徽工贸职业技术学院 · 计算机网络技术  
-> 一个喜欢折腾基础设施和 CLI 工具的「AI 协作开发者」
+> 喜欢折腾基础设施和 AI 工具链的「AI 协作开发者」  
+> 我出架构和质疑，AI 出代码
 
 ---
 
 ## 🛠️ 我在做什么
 
-写**能跑起来的工具**，而不是漂亮的 Demo。
-
-- 🖥️ **Windows / Linux 环境配置** — 机房、校园网、内网环境下的各种踩坑与一键修复
-- 🐳 **Docker & 自托管** — 在 fnOS NAS 上跑自己的服务
-- 🤖 **AI 辅助开发** — 用 Copilot / GPT 快速交付可用系统，自己负责测试、部署和 review
-- 📝 **技术博客** — [bash.yang125.fun](https://bash.yang125.fun) · 追求「复制即用」
+- 🤖 **AI 协作开发** — 多 agent 工作流日常化，也给 AI 写 skill
+- 📱 **Android / Termux** — 喜欢把整个 CLI 环境塞进手机
+- 🐳 **自托管** — 自己的服务自己跑，踩坑记录见博客
 
 ---
 
@@ -20,9 +17,10 @@
 
 | 项目 | 技术栈 | 说明 |
 |------|--------|------|
-| [**schedule-web**](https://github.com/yang12535/schedule-web) | Node.js + Express + Tailwind + Docker | 班级课表管理系统，支持一键 Docker 部署 |
-| [**github-ops**](https://github.com/yang12535/github-ops) | Python + Bash | GitHub API 运维工具集，PR / Issue / Review 一站式处理 |
-| [**blog**](https://github.com/yang12535/blog) | JavaScript | Bogl Blog 源码，静态生成 + EdgeOne Pages 部署 |
+| [**kimipocket**](https://github.com/yang12535/kimipocket) | Kotlin | 口袋Kimi：把 Kimi Code 封进单个 Android APK，安装即用，agent 完全在手机本地运行 |
+| [**kimi-webbridge-pro**](https://github.com/yang12535/kimi-webbridge-pro) | Python | Agent skill：让本地 AI 控制真实已登录的浏览器，强调隐私最小化与标签页安全 |
+| [**schedule-web**](https://github.com/yang12535/schedule-web) | Node.js + Docker | 班级课表管理系统，GHCR 预编译镜像秒级部署，[在线示例](https://class.yang125.fun) |
+| [**blog**](https://github.com/yang12535/blog) | JavaScript | 自写的轻量静态博客生成器，为 EdgeOne Pages 优化 |
 
 ---
 
@@ -30,4 +28,4 @@
 
 - 📝 博客：[bash.yang125.fun](https://bash.yang125.fun)
 - 📺 B站：[space.bilibili.com/488193013](https://space.bilibili.com/488193013)
-- 💬 文章下方留言（Giscus）
+- 💬 博客文章下方留言（Giscus）
